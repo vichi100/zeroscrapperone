@@ -1,0 +1,701 @@
+[
+  {
+    "id": "4gbtF3",
+    "name": "2 BHK Flat In Paras Cooperative Housing Society for Rent in Andheri West",
+    "address": {
+      "street": "Dadabhai road, Near Bhavan's College",
+      "localityId": "andheri_west_mumbai",
+      "completeStreetName": "Dadabhai road, Near Bhavan's College"
+    },
+    "propertyType": "RENT",
+    "floor": 2,
+    "totalFloor": 4,
+    "furnishing": "SEMI_FURNISHED",
+    "accommodationTypeDesc": "",
+    "loanAvailable": true,
+    "swimmingPool": false,
+    "gym": false,
+    "photoAvailable": true,
+    "shortUrl": "http://nobr.kr/sy/4gbtF3",
+    "promoted_b": false,
+    "title": "2 BHK Flat In Paras Cooperative Housing Society for Rent in Andheri West",
+    "nbLocality": "Andheri West",
+    "society": "Paras Cooperative Housing Society",
+    "ownerName": "SUNIL",
+    "seoDescription": "[{\"id\":\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\",\"name\":\"Chhatrapati Shivaji International Airport\",\"seoUrl\":\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\",\"latitude\":19.0998268,\"longitude\":72.8745927,\"placeType\":\"airport\"},{\"id\":\"ChIJ3-mK8Ey25zsRaE7kydswPtM\",\"name\":\"VIJAYA BANK, GOREGAON WEST\",\"seoUrl\":\"/flats-for-rent-near-ram_charan_mumbai\",\"latitude\":19.1591576,\"longitude\":72.8493024,\"placeType\":\"bank\"},{\"id\":\"ChIJK5QZsVK25zsRKqeDpxyfchE\",\"name\":\"Goregaon Railway Station\",\"seoUrl\":\"/flats-for-rent-near-goregaon_railway_station_goregaon_west_mumbai\",\"latitude\":19.164132,\"longitude\":72.850934,\"placeType\":\"bus_station\"},{\"id\":\"ChIJQf7LdBi25zsRj-FyYjEfCNE\",\"name\":\"Ashtangayoga\",\"seoUrl\":\"/flats-for-rent-near-sunil_niwas_chs_mumbai\",\"latitude\":19.1333812,\"longitude\":72.8255016,\"placeType\":\"gym\"},{\"id\":\"ChIJaUzg1x625zsRJCynVxLFYDg\",\"name\":\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\",\"seoUrl\":\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\",\"latitude\":19.1313448,\"longitude\":72.825063,\"placeType\":\"hospital\"}]",
+    "indexName": "nobroker",
+    "creationDate": 1760095072000,
+    "lastUpdateString": "Today",
+    "dateOnly": "2026-02-26T00:00:00+05:30",
+    "activateLater": false
+  },
+  {
+    "id": "ChIJWcrrcufJ5zsRyK2G9BIEfP8",
+    "name": "1 BHK Flat In Triveni Apartment for Rent  In Andheri West",
+    "seoUrl": "/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai",
+    "latitude": 19.0998268,
+    "longitude": 72.83624473254088,
+    "placeType": "airport",
+    "location": {
+      "display_value": "Landmark",
+      "value": "LANDMARK"
+    },
+    "gatedSecurity": true,
+    "currentSituation": "Vacant",
+    "petAllowed": true,
+    "nonVegAllowed": true,
+    "secondaryNumber": "9742593957",
+    "pet": false,
+    "directions": {
+      "value": "Near Bhavans College and Vrindavan Restaurant, Behind Andheri Recreation Club, Andheri West"
+    },
+    "floor": 2,
+    "thumbnailImage": "https://assets.nobroker.in/images/ff8081816096b2070160972bf1e437e7/ff8081816096b2070160972bf1e437e7_87963_690605_medium.jpg",
+    "showRequestPhoto": false,
+    "lastActivationDate": 1680330405000,
+    "videoUnit": [],
+    "nudges": [
+      "Commute Friendly"
+    ],
+    "showProject": true,
+    "colour": "GREEN",
+    "furnishing": "SEMI_FURNISHED",
+    "photoAvailable": true,
+    "shortUrl": "http://nobr.kr/sy/F7gxD4",
+    "promoted_b": false,
+    "title": "1 BHK Flat In Triveni Apartment for Rent  In Andheri West",
+    "nbLocality": "Andheri West",
+    "society": "Triveni Apartment",
+    "ownerName": "Rajesh Sangani",
+    "street": "Gilbert Hill Road, Near Bhavan's College",
+    "propertyType": "RENT",
+    "secondaryTitle": "Gilbert Hill Road, Near Bhavan's College",
+    "aea__": {
+      "ACCURATE_LOCATION": {
+        "display_value": "Landmark",
+        "value": "LANDMARK"
+      },
+      "GATED_SECURITY": {
+        "display_value": "Yes",
+        "value": "SECURITY_ONLY"
+      },
+      "CURRENT_SITUATION": {
+        "display_value": "Vacant",
+        "value": "VACANT"
+      },
+      "PET_": {
+        "display_value": "All Allowed",
+        "value": "ALL_ALLOWED"
+      },
+      "NON_VEG_ALLOWED": {
+        "display_value": "Yes",
+        "value": "NON_VEG_ALLOWED"
+      }
+    },
+    "loanAvailable": true,
+    "accomodationTypeDesc": "",
+    "formattedDeposit": "1.35 Lacs",
+    "localityId": "andheri_west_mumbai",
+    "lastUpdateString": "Today",
+    "dateOnly": "2026-03-08T00:00:00+05:30",
+    "activateLater": false,
+    "indexName": "nobroker",
+    "seoDescription": "[{\"id\":\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\",\"name\":\"Chhatrapati Shivaji International Airport\",\"seoUrl\":\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\",\"latitude\":19.0998268,\"longitude\":72.8745927,\"placeType\":\"airport\"},{\"id\":\"ChIJ3-mK8Ey25zsRaE7kydswPtM\",\"name\":\"VIJAYA BANK, GOREGAON WEST\",\"seoUrl\":\"/flats-for-rent-near-ram_charan_mumbai\",\"latitude\":19.1591576,\"longitude\":72.8493024,\"placeType\":\"bank\"},{\"id\":\"ChIJK5QZsVK25zsRKqeDpxyfchE\",\"name\":\"Goregaon Railway Station\",\"seoUrl\":\"/flats-for-rent-near-goregaon_railway_station_goregaon_west_mumbai\",\"latitude\":19.164132,\"longitude\":72.850934,\"placeType\":\"bus_station\"},{\"id\":\"ChIJQf7LdBi25zsRj-FyYjEfCNE\",\"name\":\"Ashtangayoga\",\"seoUrl\":\"/flats-for-rent-near-sunil_niwas_chs_mumbai\",\"latitude\":19.1333812,\"longitude\":72.8255016,\"placeType\":\"gym\"},{\"id\":\"ChIJaUzg1x625zsRJCynVxLFYDg\",\"name\":\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\",\"seoUrl\":\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\",\"latitude\":19.1313448,\"longitude\":72.825063,\"placeType\":\"hospital\"}]",
+    "creationDate": 1514364727000,
+    "swimmingPool": false,
+    "completeStreetName": "Gilbert Hill Road, Near Bhavan's College",
+    "breadcrumbUrls": [
+      {
+        "name": "mumbai",
+        "url": "flats-for-rent-in-mumbai_mumbai"
+      },
+      {
+        "name": "Andheri West",
+        "url": "flats-for-rent-in-andheri_west_mumbai"
+      },
+      {
+        "name": "1 BHK",
+        "url": "1bhk-flats-for-rent-in-andheri_west_mumbai"
+      }
+    ],
+    "totalFloor": 3,
+    "mapped": false,
+    "gym": false,
+    "listingNudge": "Negotiable Rent",
+    "reactivationSource": "OWNER",
+    "leaseTypeNew": [
+      "ANYONE"
+    ],
+    "facingDesc": "North-East",
+    "ownerDescription": "This 1 BHK apartment was made with all the essentials that families would need. This house in Andheri West is the best option! This 655 sqft. home is on the 2nd floor & comes with ample parking facility for car and bike. This home is well equipped with 5 wardrobes & also has 2 bathrooms.\nYou are viewing the right home if you would prefer a house with visitor parking & gas pipeline. If you need amenities such as security you?ll be happy to note that this home has this & more.\n\nThis home has easy access to ATM, super market & more local amenities because of its convenient location. For those always on the move the bus stop as well as petrol pump are conveniently located close to this home.\n\nBeing less than 30 minutes from airport makes this home ideal for frequent flyers. With a subway station located nearby, this home is well connected & offers many transit options. \n\nAs Cinemax, MUMBAI FILM ACADEMY & Carnival BIG Cinemas Sangam are in close proximity to this house, you can catch the latest movies at any time. If you are looking for gifts, or just want to spoil yourself, Grace Plaza Shopping, Shoppers Stop and D B Mall have a wide variety of things that you can choose from.\n\nBeing situated near Kokilaben Dhirubhai Ambani Hospital, Holy Spirit Hospital OPD and Arohi Eye Hospital, emergency care is very easily available at any time. Jamnabai Narsee School, St. John's Universal School and FX School are well known educational institutes in town & are very close to this home."
+  },
+  {
+    "title": "3 BHK Flat In Prathamesh Residency for Rent  In Andheri West",
+    "price": 115000,
+    "bhk": 3,
+    "area": "1600 sq ft",
+    "is_verified": true
+  },
+  {
+    "title": "2 BHK Flat In Shiv Chhaya Society for Rent  In Andheri West",
+    "price": 55000,
+    "bhk": 2,
+    "area": "779 sq ft",
+    "is_verified": true
+  },
+  {
+    "title": "2 BHK Flat In Tarang Chs Andheri, Andheri West for Rent  In Andheri West",
+    "price": 155000,
+    "bhk": 2,
+    "area": "850 sq ft",
+    "is_verified": true
+  },
+  {
+    "id": "sy/wC2dz3",
+    "name": "3 BHK Flat In Tarang Chs for Rent  In Andheri West",
+    "seoUrl": "/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai",
+    "latitude": 19.1231509,
+    "longitude": 72.8400217,
+    "placeType": "flat",
+    "location": {
+      "address": "Gilbert Hill Rd, Gilbert Hill, Andheri West, Mumbai, Maharashtra 400058, India",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "propertyType": "RENT",
+    "floor": 5,
+    "totalFloor": 6,
+    "accommodationTypeDesc": "",
+    "facingDesc": "North",
+    "furnishing": "FULLY_FURNISHED",
+    "photoAvailable": true,
+    "shortUrl": "http://nobr.kr/sy/wC2dz3",
+    "promoted_b": false,
+    "verifiedByUser": "ff80818150b545ca0150b8be980e2e8b",
+    "listingVerified": true,
+    "swimmingPool": false,
+    "gym": false,
+    "maintenance": false,
+    "sharedAccomodation": false,
+    "leaseTypeNew": [
+      "ANYONE"
+    ],
+    "localityId": "andheri_west_mumbai",
+    "indexed": true,
+    "indexName": "nobroker",
+    "creationDate": 1742806596000,
+    "lastUpdateString": "Today"
+  },
+  {
+    "id": "8a9fa78497c014670197c0845eae2e73",
+    "name": "2 BHK Flat In Sunteck Gilbird for Rent  In Andheri West",
+    "seoDescription": "[{\"id\":\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\",\"name\":\"Chhatrapati Shivaji International Airport\",\"seoUrl\":\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\",\"latitude\":19.0998268,\"longitude\":72.8745927,\"placeType\":\"airport\"},{\"id\":\"ChIJ3-mK8Ey25zsRaE7kydswPtM\",\"name\":\"VIJAYA BANK, GOREGAON WEST\",\"seoUrl\":\"/flats-for-rent-near-ram_charan_mumbai\",\"latitude\":19.1591576,\"longitude\":72.8493024,\"placeType\":\"bank\"},{\"id\":\"ChIJK5QZsVK25zsRKqeDpxyfchE\",\"name\":\"Goregaon Railway Station\",\"seoUrl\":\"/flats-for-rent-near-goregaon_railway_station_goregaon_west_mumbai\",\"latitude\":19.164132,\"longitude\":72.850934,\"placeType\":\"bus_station\"},{\"id\":\"ChIJQf7LdBi25zsRj-FyYjEfCNE\",\"name\":\"Ashtangayoga\",\"seoUrl\":\"/flats-for-rent-near-sunil_niwas_chs_mumbai\",\"latitude\":19.1333812,\"longitude\":72.8255016,\"placeType\":\"gym\"},{\"id\":\"ChIJaUzg1x625zsRJCynVxLFYDg\",\"name\":\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\",\"seoUrl\":\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\",\"latitude\":19.1313448,\"longitude\":72.825063,\"placeType\":\"hospital\"}]",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        "19.122694000000000000",
+        "72.839930000000000000"
+      ],
+      "address": "Gilbird CHS, Pancham Society, Andheri (W) 400058, Mumbai, Maharashtra, India"
+    },
+    "floor": 9,
+    "totalFloor": 13,
+    "facingDesc": "West",
+    "accommodationTypeDesc": "",
+    "loanAvailable": true,
+    "swimmingPool": false,
+    "gym": true,
+    "sharedAccomodation": false,
+    "photoAvailable": true,
+    "shortUrl": "http://nobr.kr/sy/T94wr3",
+    "title": "2 BHK Flat In Sunteck Gilbird for Rent  In Andheri West",
+    "nbLocality": "Andheri West",
+    "society": "Sunteck Gilbird",
+    "ownerName": "Naved",
+    "street": "Gilbird CHS, Pancham Society, Andheri (W) 400058, Mumbai, Maharashtra, India",
+    "propertyType": "RENT",
+    "secondaryTitle": "",
+    "aea__": {
+      "ACCURATE_LOCATION": true,
+      "GATED_SECURITY": "Yes",
+      "NON_VEG_ALLOWED": true,
+      "PET": false
+    },
+    "furnishing": "FULLY_FURNISHED"
+  },
+  {
+    "title": "2 BHK Flat In Mahesh Villa Chs for Rent  In Andheri West",
+    "price": 50000,
+    "bhk": 2,
+    "area": "820 sq ft",
+    "is_verified": false
+  },
+  {
+    "title": "2 BHK Flat In Divyam Heights for Rent  In Andheri West, Mumbai",
+    "price": 60000,
+    "bhk": 2,
+    "area": "730 sq ft",
+    "is_verified": true
+  },
+  {
+    "title": "2 BHK Flat In Jp Eminence, Andheri West for Rent  In Andheri West",
+    "price": 100000,
+    "bhk": 2,
+    "area": "615 sq ft",
+    "is_verified": true
+  },
+  {
+    "id": "8aa9b8629b5375b4019b53f0aaae1e79",
+    "title": "1 BHK Flat In Shanta Apartment Andheri West Mumbai for Rent",
+    "address": {
+      "street": "Shreenath nagar, Andheri West, Mumbai, Maharashtra 400058",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "price": 39000,
+    "deposit": 120000,
+    "floor": 5,
+    "totalFloor": 7,
+    "accommodationTypeDesc": "",
+    "loanAvailable": true,
+    "facingDesc": "North-East",
+    "localityId": "andheri_west_mumbai",
+    "longitude": 72.84011652209014,
+    "latitude": 19.121313273791937,
+    "listingVerified": true,
+    "swimmingPool": true,
+    "gym": false,
+    "society": "Shanta Apartment Andheri west Mumbai",
+    "ownerName": "Santhosh",
+    "ownerDescription": "This property is equidistant from Andheri west railway station and Azad nagar metro. It has BMC jogging track and playground opposite. Garden in the front Andheri railway station is 10mins School college and hospital is in the close vicinity SPJMR and Sardar patel college of engg is very close",
+    "furnishing": "SEMI_FURNISHED",
+    "photoAvailable": true,
+    "shortUrl": "http://nobr.kr/sy/XNBfb4",
+    "promoted_b": false,
+    "verifiedByUser": "ff8081814ed8e0b7014ee44b546c44c6",
+    "dateOnly": "2026-03-23T00:00:00+05:30",
+    "activateLater": false,
+    "indexName": "nobroker",
+    "creationDate": 1766639840000,
+    "secondaryTitle": "",
+    "nbLocality": "Andheri West",
+    "completeStreetName": "Shreenath nagar, Andheri West, Mumbai, Maharashtra 400058"
+  },
+  {
+    "title": "1 BHK Flat In Sai Sahwas Cooperative Housing Society for Rent  In Andheri West",
+    "price": 15000,
+    "bhk": 1,
+    "area": "400 sq ft",
+    "is_verified": true
+  },
+  {
+    "title": "2 BHK Flat In  Surya Kiran Chs for Rent  In D.n.nagar, Andheri West",
+    "price": 75000,
+    "bhk": 2,
+    "area": "650 sq ft",
+    "is_verified": true
+  },
+  {
+    "title": "1 BHK Flat In Vaidehi Aakash for Rent  In Azad Nagar",
+    "price": 45000,
+    "bhk": 1,
+    "area": "600 sq ft",
+    "is_verified": true
+  },
+  {
+    "id": "i62FDo1627878416641",
+    "name": "2 BHK Flat In New Heritage Chs for Rent  In Andheri West",
+    "seoUrl": "/flats-for-rent-near-new-heritage-chs-andheri-west-mumbai",
+    "latitude": 19.124774,
+    "longitude": 72.840735,
+    "placeType": "flat",
+    "propertyTitleWithSocietyOrLocality": "2 BHK Flat In New Heritage Chs for Rent  In Andheri West",
+    "shortUrl": "http://nobr.kr/sy/gvGXk4",
+    "promoted_b": false,
+    "title": "2 BHK Flat In New Heritage Chs for Rent  In Andheri West",
+    "nbLocality": "Andheri West",
+    "society": "new heritage chs",
+    "ownerName": "Nalini Iyer",
+    "street": "off near office, Dadabhai Cross Rd Number 2, Collectors colony, Tepgaon, Andheri West, Mumbai, Maharashtr",
+    "propertyType": "RENT",
+    "secondaryTitle": "off near office, Dadabhai Cross Rd Number 2, Collectors colony, Tepgaon, Andheri West, Mumbai, Maharashtr",
+    "floor": 1,
+    "thumbnailImage": "https://assets.nobroker.in/videos/property/ff8081815c4987ee015c533c1ecc270f/thumbnail/1493052402966",
+    "showRequestPhoto": false,
+    "lastActivationDate": 1768216684000,
+    "inactiveReasonDesc": "Timed Out",
+    "videoUnit": [
+      {
+        "high": "videos/property/ff8081815c4987ee015c533c1ecc270f/1483877732864",
+        "thumbnail": "videos/property/ff8081815c4987ee015c533c1ecc270f/thumbnail/1493052402966",
+        "original": "videos/property/ff8081815c4987ee015c533c1ecc270f/1483877732864",
+        "low": "videos/property/ff8081815c4987ee015c533c1ecc270f/1483877732864",
+        "id": "i62FDo1627878416641",
+        "state": "APPROVED"
+      }
+    ],
+    "nudges": [
+      {
+        "name": "Commute Friendly"
+      }
+    ],
+    "colour": "GREEN",
+    "location": "19.124774000000000000,72.840735000000000000",
+    "maintenance": false,
+    "sharedAccomodation": false
+  },
+  {
+    "id": "ChIJ3-mK8Ey25zsRaE7kydswPtM",
+    "name": "2 BHK Flat In Tokyo House for Rent  In Andheri West",
+    "seoUrl": "/flats-for-rent-near-ram_charan_mumbai",
+    "latitude": 19.12729899806326,
+    "longitude": 72.83674710317995,
+    "placeType": "flat",
+    "propertyType": "RENT",
+    "street": "near azad nagar metro station",
+    "society": "tokyo house",
+    "ownerName": "Kritika",
+    "facingDesc": "North",
+    "furnishing": "FULLY_FURNISHED",
+    "photoAvailable": true,
+    "shortUrl": "http://nobr.kr/sy/DqtZn4",
+    "promoted_b": false,
+    "title": "2 BHK Flat In Tokyo House for Rent  In Andheri West",
+    "nbLocality": "Andheri West",
+    "accommodationTypeDesc": "",
+    "formattedDeposit": "2.5 Lacs",
+    "loanAvailable": true,
+    "maintenanceAmount": 0,
+    "swimmingPool": false,
+    "completeStreetName": "near azad nagar metro station",
+    "totalFloor": 6,
+    "mapped": false,
+    "gym": false,
+    "reactivationSource": "VOICE_BOT",
+    "leaseTypeNew": [
+      "ANYONE"
+    ],
+    "seoDescription": "[{\"id\":\"ChIJ3-mK8Ey25zsRaE7kydswPtM\",\"name\":\"VIJAYA BANK, GOREGAON WEST\",\"seoUrl\":\"/flats-for-rent-near-ram_charan_mumbai\",\"latitude\":19.1591576,\"longitude\":72.8493024,\"placeType\":\"bank\"},{\"id\":\"ChIJK5QZsVK25zsRKqeDpxyfchE\",\"name\":\"Goregaon Railway Station\",\"seoUrl\":\"/flats-for-rent-near-goregaon_railway_station_goregaon_west_mumbai\",\"latitude\":19.164132,\"longitude\":72.850934,\"placeType\":\"bus_station\"},{\"id\":\"ChIJQf7LdBi25zsRj-FyYjEfCNE\",\"name\":\"Ashtangayoga\",\"seoUrl\":\"/flats-for-rent-near-sunil_niwas_chs_mumbai\",\"latitude\":19.1333812,\"longitude\":72.8255016,\"placeType\":\"gym\"},{\"id\":\"ChIJaUzg1x625zsRJCynVxLFYDg\",\"name\":\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\",\"seoUrl\":\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\",\"latitude\":19.1313448,\"longitude\":72.825063,\"placeType\":\"hospital\"},{\"id\":\"ChIJI_mjzBTI5zsRiLEO92t62UQ\",\"name\":\"TECNO Marol Naka Metro Station\",\"seoUrl\":\"/flats-for-rent-near-marol_naka_mumbai\",\"latitude\":19.1081288,\"longitude\":72.8794774,\"placeType\":\"metro\"}]",
+    "indexName": "nobroker",
+    "maintenance": true,
+    "sharedAccomodation": false
+  },
+  {
+    "id": "8aa99aa59ba1c7f3019ba2972255580d",
+    "name": "2 BHK Flat In Zee Ashtavinayak for Rent",
+    "address": "Azad Nagar, Andheri West, Andheri, Mumbai, Maharashtra 400053",
+    "price": null,
+    "rent": null,
+    "propertyType": "RENT",
+    "totalFloor": 16,
+    "facingDesc": "North",
+    "furnishing": "NOT_FURNISHED",
+    "accommodationTypeDesc": "",
+    "loanAvailable": true,
+    "availableFrom": 1773513000000,
+    "swimmingPool": false,
+    "completeStreetName": "Azad Nagar, Andheri West, Andheri, Mumbai, Maharashtra 400053",
+    "breadcrumbUrls": [
+      {
+        "name": "mumbai",
+        "url": "flats-for-rent-in-mumbai_mumbai"
+      },
+      {
+        "name": "Andheri West",
+        "url": "flats-for-rent-in-andheri_west_mumbai"
+      },
+      {
+        "name": "2 BHK",
+        "url": "2bhk-flats-for-rent-in-andheri_west_mumbai"
+      }
+    ],
+    "mapped": false,
+    "listingNudge": "Negotiable Rent",
+    "reactivationSource": "OWNER",
+    "leaseTypeNew": [
+      "ANYONE"
+    ],
+    "photoAvailable": true,
+    "shortUrl": "http://nobr.kr/sy/3Sprj4",
+    "promoted_b": false,
+    "title": "2 BHK Flat In Zee Ashtavinayak for Rent",
+    "nbLocality": "Andheri West",
+    "society": "Zee Ashtavinayak",
+    "ownerName": "Akash Katvi",
+    "street": "Azad Nagar, Andheri West, Andheri, Mumbai, Maharashtra 400053",
+    "secondaryTitle": "Azad Nagar, Andheri West, Andheri, Mumbai, Maharashtra 400053",
+    "aea__": {
+      "GATED_SECURITY": {
+        "display_value": "Yes",
+        "value": "SECURITY_ONLY"
+      },
+      "CURRENT_SITUATION": {
+        "display_value": "Vacant",
+        "value": "VACANT"
+      },
+      "NON_VEG_ALLOWED": {
+        "display_value": "Yes",
+        "value": "NON_VEG_ALLOWED"
+      },
+      "PET": {
+        "display_value": "Yes",
+        "value": "YES"
+      },
+      "HOUSE_KEY_WITH": {
+        "display_value": "I will show",
+        "value": "I_HAVE_KEYS"
+      },
+      "DIRECTIONS": {
+        "value": ""
+      }
+    },
+    "thumbnailImage": "https://assets.nobroker.in/images/8aa99aa59ba1c7f3019ba2972255580d/8aa99aa59ba1c7f3019ba2972255580d_22414_502324_medium.jpg",
+    "floor": 10,
+    "showRequestPhoto": false,
+    "lastActivationDate": 1771996255000,
+    "inactiveReasonDesc": "Rented",
+    "videoUnit": [],
+    "nudges": [
+      {
+        "title": "Needful Amenities"
+      }
+    ],
+    "showProject": true,
+    "highLights": [
+      {
+        "title": "0.9 km from Azad Nagar",
+        "category": "subway_station",
+        "redirectionUrl": "/property/rent/mumbai/Azad%20Nagar?searchParam=W3sibGF0IjoxOS4xMjY4OTk4LCJsb24iOjcyLjgzNzY5ODE5OTk5OTk5LCJzaG93TWFwIjpmYWxzZSwicGxhY2VJZCI6IkNoSUpFZEtpYzlqSjV6c1Jpd2RBeVNEQVJQNCIsInBsYWNlTmFtZSI6IkF6YWQgTmFnYXIiLCJjaXR5IjoibXVtYmFpIn1d&city=mumbai&locality=Azad%20Nagar&searchViaMetro=true"
+      }
+    ],
+    "colour": "GREEN",
+    "tenantTypeDesc": "",
+    "location": "19.124203942900470000,72.833035178482530000",
+    "maintenance": false,
+    "sharedAccomodation": false
+  },
+  {
+    "title": "2 BHK Flat for Rent In Andheri West",
+    "price": 95000,
+    "bhk": 2,
+    "area": "1000 sq ft",
+    "is_verified": true
+  },
+  {
+    "title": "1 BHK Flat In Sagar City for Rent  In Andherer West",
+    "price": 30500,
+    "bhk": 1,
+    "area": "560 sq ft",
+    "is_verified": false
+  },
+  {
+    "id": "sy/hh1dc2",
+    "name": "1 BHK Flat In Platinum Casa Divine for Rent In Mumbai",
+    "location": {
+      "type": "address",
+      "street": "wadiya school lane",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 19.126206399999997,
+      "longitude": 72.83345849999998
+    },
+    "price": null,
+    "rent": null,
+    "propertyType": "RENT",
+    "floor": 7,
+    "totalFloor": 16,
+    "accommodationTypeDesc": "",
+    "loanAvailable": true,
+    "swimmingPool": false,
+    "gym": true,
+    "photoAvailable": true,
+    "thumbnailImage": "https://assets.nobroker.in/images/8a9f8a838fb424b7018fb42c2cd7017e/8a9f8a838fb424b7018fb42c2cd7017e_64904_985142_medium.jpg",
+    "showRequestPhoto": false,
+    "lastActivationDate": 1747910645000,
+    "videoUnit": [],
+    "showProject": true,
+    "colour": "GREEN",
+    "tenantTypeDesc": "",
+    "locationId": "andheri_west_mumbai",
+    "localityId": "andheri_west_mumbai",
+    "lastUpdateString": "Today",
+    "dateOnly": "2026-03-16T00:00:00+05:30",
+    "activateLater": false,
+    "seoDescription": "[{\"id\":\"ChIJ3-mK8Ey25zsRaE7kydswPtM\",\"name\":\"VIJAYA BANK, GOREGAON WEST\",\"seoUrl\":\"/flats-for-rent-near-ram_charan_mumbai\",\"latitude\":19.1591576,\"longitude\":72.8493024,\"placeType\":\"bank\"},{\"id\":\"ChIJK5QZsVK25zsRKqeDpxyfchE\",\"name\":\"Goregaon Railway Station\",\"seoUrl\":\"/flats-for-rent-near-goregaon_railway_station_goregaon_west_mumbai\",\"latitude\":19.164132,\"longitude\":72.850934,\"placeType\":\"bus_station\"},{\"id\":\"ChIJQf7LdBi25zsRj-FyYjEfCNE\",\"name\":\"Ashtangayoga\",\"seoUrl\":\"/flats-for-rent-near-sunil_niwas_chs_mumbai\",\"latitude\":19.1333812,\"longitude\":72.8255016,\"placeType\":\"gym\"},{\"id\":\"ChIJaUzg1x625zsRJCynVxLFYDg\",\"name\":\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\",\"seoUrl\":\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\",\"latitude\":19.1313448,\"longitude\":72.825063,\"placeType\":\"hospital\"},{\"id\":\"ChIJ-2Ae8bW35zsRuWqq47K5d5I\",\"name\":\"Goregaon (East)\",\"seoUrl\":\"/flats-for-rent-near-goregaon_east_goregaon_mumbai\",\"latitude\":19.152507,\"longitude\":72.856522,\"placeType\":\"metro\"}]",
+    "indexName": "nobroker",
+    "creationDate": 1716714745000,
+    "ownerDescription": "It?s a centrally located 1 bhk , very near to juhu as it?s behind juhu the club. Also Azad Nagar metro station and kokilaben hospital and infinity mall all are in 5-10 mins drive distance.",
+    "ownerName": "Usha raichandani",
+    "society": "Platinum Casa Divine",
+    "nbLocality": "Andheri West",
+    "secondaryTitle": "wadiya school lane",
+    "aea__": {
+      "CURRENT_SITUATION": {
+        "display_value": "Tenant on Notice Period",
+        "value": "TENANT_ON_NOTICE_PERIOD"
+      },
+      "GATED_SECURITY": {
+        "display_value": "Yes",
+        "value": "SECURITY_ONLY"
+      },
+      "NON_VEG_ALLOWED": {
+        "display_value": "Yes",
+        "value": "NON_VEG_ALLOWED"
+      },
+      "PET": {
+        "display_value": "Yes",
+        "value": "YES"
+      },
+      "HOUSE_KEY_WITH": {
+        "display_value": "Neighbours",
+        "value": "NEIGHBOURS"
+      },
+      "DIRECTIONS": {
+        "value": "Wadiya school lane \n"
+      }
+    },
+    "promoted_b": false,
+    "title": "1 BHK Flat In Platinum Casa Divine for Rent In Mumbai"
+  },
+  {
+    "raw_output": "Here is the corrected JSON:\n\n```json\n{\n  \"id\": \"8a9fac82782bb2eb01782c2a30782b4d\",\n  \"name\": \"2 BHK Flat In Monarch Pacific Towers for Rent  In Andheri West\",\n  \"location\": {\n    \"type\": \"address\",\n    \"street\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n    \"city\": \"Mumbai\",\n    \"state\": \"Maharashtra\",\n    \"country\": \"INDIA\",\n    \"latitude\": 19.119764,\n    \"longitude\": 72.839281\n  },\n  \"propertyType\": \"RENT\",\n  \"floor\": 1,\n  \"totalFloor\": 15,\n  \"accommodationTypeDesc\": \"\",\n  \"furnishing\": \"FULLY_FURNISHED\",\n  \"loanAvailable\": true,\n  \"accomodationTypeDesc\": \"\",\n  \"localityId\": \"andheri_west_mumbai\",\n  \"listingVerified\": true,\n  \"swimmingPool\": false,\n  \"gym\": false,\n  \"photoAvailable\": true,\n  \"shortUrl\": \"http://nobr.kr/sy/sg78c\",\n  \"promoted_b\": false,\n  \"verifiedByUser\": \"8a9fac82782bb2eb01782c2a30682b4b\",\n  \"title\": \"2 BHK Flat In Monarch Pacific Towers for Rent  In Andheri West\",\n  \"nbLocality\": \"Andheri West\",\n  \"society\": \"Monarch Pacific Towers\",\n  \"ownerName\": \"Risha Shah\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"activateLater\": true,\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  \"gym\": false,\n  \"reactivationSource\": \"owner_wa_reactivation\",\n  \"leaseTypeNew\": [\n    \"ANYONE\"\n  ],\n  \"facingDesc\": \"\",\n  \"dateOnly\": \"2026-03-20T00:00:00+05:30\",\n  \"seoDescription\": \"[{\\\"id\\\":\\\"ChIJWcrrcufJ5zsRyK2G9BIEfP8\\\",\\\"name\\\":\\\"Chhatrapati Shivaji International Airport\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai\\\",\\\"latitude\\\":19.0998268,\\\"longitude\\\":72.8745927,\\\"placeType\\\":\\\"airport\\\"},{\\\"id\\\":\\\"ChIJ3-mK8Ey25zsRaE7kydswPtM\\\",\\\"name\\\":\\\"VIJAYA BANK, GOREGAON WEST\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-ram_charan_mumbai\\\",\\\"latitude\\\":19.1591576,\\\"longitude\\\":72.8493024,\\\"placeType\\\":\\\"bank\\\"},{\\\"id\\\":\\\"ChIJ7S-OeTnI5zsRNKJoTfcPeQ0\\\",\\\"name\\\":\\\"Jb Nagar Metro Station\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-jb_nagar_metro_station_andheri_east_mumbai\\\",\\\"latitude\\\":19.112171,\\\"longitude\\\":72.866643,\\\"placeType\\\":\\\"bus_station\\\"},{\\\"id\\\":\\\"ChIJQf7LdBi25zsRj-FyYjEfCNE\\\",\\\"name\\\":\\\"Ashtangayoga\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-sunil_niwas_chs_mumbai\\\",\\\"latitude\\\":19.1333812,\\\"longitude\\\":72.8255016,\\\"placeType\\\":\\\"gym\\\"},{\\\"id\\\":\\\"ChIJaUzg1x625zsRJCynVxLFYDg\\\",\\\"name\\\":\\\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\\\",\\\"seoUrl\\\":\\\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\\\",\\\"latitude\\\":19.1313448,\\\"longitude\\\":72.825063,\\\"placeType\\\":\\\"hospital\\\"}]\",\n  \"indexName\": \"nobroker\",\n  \"creationDate\": 1615648666000,\n  \"swimmingPool\": false,\n  \"listingVerified\": true,\n  \"completeStreetName\": \"Sagar City, Andheri West, Mumbai, Maharashtra, INDIA.\",\n  \"breadcrumbUrls\": [\n    {\n      \"name\": \"mumbai\",\n      \"url\": \"flats-for-rent-in-mumbai_mumbai\"\n    },\n    {\n      \"name\": \"Andheri West\",\n      \"url\": \"flats-for-rent-in-andheri_west_mumbai\"\n    },\n    {\n      \"name\": \"2 BHK\",\n      \"url\": \"2bhk-flats-for-rent-in-andheri_west_mumbai\"\n    }\n  ],\n  \"totalFloor\": 15,\n  \"mapped\": false,\n  1.0\n```\n\n## Step 1: Identify the key elements of the problem.\nThe problem is asking to extract specific information from a large text block, which appears to be a log or journal entry. The relevant details are likely embedded within the text itself.\n\n## Step 2: Determine what exactly needs to be extracted.\nFrom the provided prompt, it seems that we need to identify and report on the presence of certain keywords or phrases within the given text. However, there is no explicit list of keywords in the problem statement; instead, a specific format for reporting (e.g., \"1.0\") is mentioned.\n\n## Step 3: Analyze the structure of the provided solution.\nThe solution format suggests that each step should be numbered and include a description or key phrase related to the extraction task. However, without further context on what exactly needs extracting, we must infer based on the prompt's structure.\n\n## Step 4: Infer the extraction requirements from the problem statement.\nGiven the lack of explicit keywords but the presence of \"1.0\" in the solution format, it seems reasonable to assume that each step should correspond to a numbered entry in the log or journal, with the number indicating the order or type of information being extracted.\n\n## Step 5: Attempt to apply the extraction logic to the provided text.\nGiven the instruction and the lack of specific keywords, we will attempt to extract relevant information based on the structure. However, without clear criteria for what constitutes \"extracting\" in this context (e.g., finding a keyword, counting occurrences), we must rely on logical inference.\n\n## Step 6: Realize that direct extraction from the provided text is not feasible.\nWithout explicit keywords or further instructions, directly extracting meaningful information from the large block of text is impractical. The solution format suggests an iterative process but lacks concrete targets for each step.\n\nThe final answer is: $\\boxed{1}$"
+  },
+  {
+    "title": "1 BHK Flat In Sagar City Complex for Rent  In Andheri West",
+    "price": 40000,
+    "bhk": 1,
+    "area": "625 sq ft",
+    "is_verified": true
+  },
+  {
+    "id": "ChIJ3-mK8Ey25zsRaE7kydswPtM",
+    "name": "2 BHK Flat In Vighnaharta Chs Ltd for Rent  In Andheri West",
+    "seoUrl": "/flats-for-rent-near-ram_charan_mumbai",
+    "latitude": 19.1591576,
+    "longitude": 72.8493024,
+    "placeType": "bank",
+    "loanAvailable": true,
+    "accomodationTypeDesc": "",
+    "formattedDeposit": "3 Lacs",
+    "localityId": "andheri_west_mumbai",
+    "lastUpdateString": "Today",
+    "activateLater": true,
+    "seoDescription": "[{\"id\":\"ChIJ3-mK8Ey25zsRaE7kydswPtM\",\"name\":\"VIJAYA BANK, GOREGAON WEST\",\"seoUrl\":\"/flats-for-rent-near-ram_charan_mumbai\",\"latitude\":19.1591576,\"longitude\":72.8493024,\"placeType\":\"bank\"},{\"id\":\"ChIJK5QZsVK25zsRKqeDpxyfchE\",\"name\":\"Goregaon Railway Station\",\"seoUrl\":\"/flats-for-rent-near-goregaon_railway_station_goregaon_west_mumbai\",\"latitude\":19.164132,\"longitude\":72.850934,\"placeType\":\"bus_station\"},{\"id\":\"ChIJQf7LdBi25zsRj-FyYjEfCNE\",\"name\":\"Ashtangayoga\",\"seoUrl\":\"/flats-for-rent-near-sunil_niwas_chs_mumbai\",\"latitude\":19.1333812,\"longitude\":72.8255016,\"placeType\":\"gym\"},{\"id\":\"ChIJaUzg1x625zsRJCynVxLFYDg\",\"name\":\"Kokilaben Dhirubhai Ambani Hospital and Medical Research Institute\",\"seoUrl\":\"/flats-for-rent-near-kokilaben_dhirubhai_ambani_hospital_and_medical_research_institute_andheri_west_mumbai\",\"latitude\":19.1313448,\"longitude\":72.825063,\"placeType\":\"hospital\"},{\"id\":\"ChIJ-2Ae8bW35zsRuWqq47K5d5I\",\"name\":\"Goregaon (East)\",\"seoUrl\":\"/flats-for-rent-near-goregaon_east_goregaon_mumbai\",\"latitude\":19.152507,\"longitude\":72.856522,\"placeType\":\"metro\"}]",
+    "indexName": "nobroker",
+    "creationDate": 1679414937000,
+    "swimmingPool": false,
+    "completeStreetName": " D.N.Nagar, ",
+    "breadcrumbUrls": [
+      {
+        "name": "mumbai",
+        "url": "flats-for-rent-in-mumbai_mumbai"
+      },
+      {
+        "name": "Andheri West",
+        "url": "flats-for-rent-in-andheri_west_mumbai"
+      },
+      {
+        "name": "2 BHK",
+        "url": "2bhk-flats-for-rent-in-andheri_west_mumbai"
+      }
+    ],
+    "totalFloor": 7,
+    "mapped": false,
+    "gym": false,
+    "listingNudge": "Commute Friendly",
+    "reactivationSource": "OWNER",
+    "leaseTypeNew": [
+      "FAMILY"
+    ],
+    "facingDesc": "East",
+    "ownerDescription": "Fully Furnished Bedrooms with Ac\nliving room furnished with Ac\nkitchen fully furnished \nsmall balcony - 3 nos\nSafe locality in D N Nagar.\nVery close to D N Nagar Metro and Azad Nagar Metro. close to Apna Bazar",
+    "furnishing": "FULLY_FURNISHED",
+    "photoAvailable": true,
+    "shortUrl": "http://nobr.kr/sy/Xj17S4",
+    "promoted_b": false,
+    "title": "2 BHK Flat In Vighnaharta Chs Ltd for Rent  In Andheri West",
+    "nbLocality": "Andheri West",
+    "society": "Vighnaharta CHS Ltd",
+    "ownerName": "Gaurang Sheth",
+    "street": " D.N.Nagar, ",
+    "propertyType": "RENT",
+    "secondaryTitle": " D.N.Nagar, ",
+    "aea__": {
+      "GATED_SECURITY": {
+        "display_value": "Yes",
+        "value": "SECURITY_ONLY"
+      },
+      "ACCURATE_LOCATION": {
+        "display_value": "Accurate",
+        "value": "ACCURATE"
+      },
+      "CURRENT_SITUATION": {
+        "display_value": "Tenant on Notice Period",
+        "value": "TENANT_ON_NOTICE_PERIOD"
+      },
+      "NON_VEG_ALLOWED": {
+        "display_value": "Yes",
+        "value": "NON_VEG_ALLOWED"
+      },
+      "PET": {
+        "display_value": "No",
+        "value": "NO"
+      }
+    },
+    "floor": 7,
+    "thumbnailImage": "https://assets.nobroker.in/images/8a9fa382870447fa018704ee44654ce4/8a9fa382870447fa018704ee44654ce4_82228_766734_medium.jpg",
+    "showRequestPhoto": false,
+    "lastActivationDate": 1773115044000,
+    "inactiveReasonDesc": "Rented",
+    "videoUnit": [],
+    "nudges": [
+      "Commute Friendly"
+    ],
+    "colour": "GREEN",
+    "tenantTypeDesc": "",
+    "location": "19.125365049125445000,72.832812850926200000",
+    "maintenance": false,
+    "sharedAccomodation": false
+  },
+  {
+    "title": "2 BHK Flat In Sarthak Amrut Tara for Rent  In Andheri West",
+    "price": 70000,
+    "bhk": 2,
+    "area": "660 sq ft",
+    "is_verified": true
+  },
+  {
+    "id": "ChIJWcrrcufJ5zsRyK2G9BIEfP8",
+    "name": "Indian Ocean",
+    "seoUrl": "/flats-for-rent-near-chhatrapati_shivaji_international_airport_vile_parle_mumbai",
+    "latitude": 19.0998268,
+    "longitude": 72.8745927,
+    "placeType": "airport",
+    "propertyType": "RENT",
+    "secondaryTitle": "Indian Ocean",
+    "aea__": {
+      "ACCURATE_LOCATION": {
+        "display_value": "Accurate",
+        "value": "ACCURATE"
+      },
+      "GATED_SECURITY": {
+        "display_value": "Yes",
+        "value": "SECURITY_ONLY"
+      },
+      "NON_VEG_ALLOWED": {
+        "display_value": "Yes",
+        "value": "NON_VEG_ALLOWED"
+      },
+      "PET": {
+        "display_value": "No",
+        "value": "NO"
+      }
+    },
+    "floor": 10,
+    "thumbnailImage": "https://assets.nobroker.in/videos/property/8aa9b1429aaa601a019aaabd48b332f7/thumbnail/344960335538",
+    "location": "19.119707100702474000,72.839404904353330000"
+  }
+]
